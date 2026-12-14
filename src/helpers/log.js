@@ -19,6 +19,11 @@ async function logToChannel(client, guild, message) {
                         embedTitle = 'Timed out!';
                         embedColor = 0xe86d0f;
                         break;
+
+                    case 'kick':
+                        embedTitle = 'Kicked!';
+                        embedColor = 0xe8a113;
+                        break;
     
                     case 'ban':
                         embedTitle = 'Banned!';
